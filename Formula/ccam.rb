@@ -1,7 +1,6 @@
 class Ccam < Formula
   desc "Several Claude Code accounts on one computer"
   homepage "https://ccam.dev"
-  version "0.29.0"
   license "MIT"
 
   on_macos do
