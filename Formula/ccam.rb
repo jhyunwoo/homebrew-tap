@@ -5,23 +5,23 @@ class Ccam < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jhyunwoo/ccam/releases/download/v0.29.0/ccam_darwin_arm64.tar.gz"
-      sha256 "975b65355c7556717257aaf49f2202db56752b58ef6dcf124c9c714546418114"
+      url "https://github.com/jhyunwoo/ccam/releases/download/v0.30.0/ccam_darwin_arm64.tar.gz"
+      sha256 "fd4bcbded41d743b4e3e00d572cf87fb5cbcbe71f715fc379c8bcf63ac5ac214"
     end
     on_intel do
-      url "https://github.com/jhyunwoo/ccam/releases/download/v0.29.0/ccam_darwin_amd64.tar.gz"
-      sha256 "fd67bbcb528f8815c57c504b0ec646dd120d283c1b2ad06cd8d53a1b3e8b1197"
+      url "https://github.com/jhyunwoo/ccam/releases/download/v0.30.0/ccam_darwin_amd64.tar.gz"
+      sha256 "ec3d01e86629d2641653bfb93a7c8a429a8f57baf7f57afd75d7aac92349d523"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jhyunwoo/ccam/releases/download/v0.29.0/ccam_linux_arm64.tar.gz"
-      sha256 "03eaf47c5fe1140087d479a9717118ac92da48f3ccceb358a2808a3d66ea2fec"
+      url "https://github.com/jhyunwoo/ccam/releases/download/v0.30.0/ccam_linux_arm64.tar.gz"
+      sha256 "295f0734a94b2cc7c9b193e721aa309efcd876e9b93b726d13ab77f38b774418"
     end
     on_intel do
-      url "https://github.com/jhyunwoo/ccam/releases/download/v0.29.0/ccam_linux_amd64.tar.gz"
-      sha256 "4e2b4b099e74a28eeebdf545fc50474513116a04477c5f597b4b05e21b051d8a"
+      url "https://github.com/jhyunwoo/ccam/releases/download/v0.30.0/ccam_linux_amd64.tar.gz"
+      sha256 "3a7501924a1edf9672ce191c6778c598124645786f81f4e650ea721ae04d6690"
     end
   end
 
